@@ -40,17 +40,23 @@ int main() {
 	cout << "l = " << l << endl;
 	cout << "Po zamianie: " << endl;
 	swapg();*/
-	
-	// Zad 1.
-	int a;
-	int* ptr;
-	ptr = &a;
-	cout << "Podaj liczbe calkowita: ";
-	cin >> *ptr;
-	a = *ptr;
-	cout << "Wartosc zmiennej: " << a << endl;
+	//// Zad 1.
+	//int a;
+	//int* ptr;
+	//ptr = &a;
+	//cout << "Podaj liczbe calkowita: ";
+	//cin >> *ptr;
+	//cout << "Wartosc zmiennej: " << a << endl;
 
-
+	// Zad 2.
+	int jakas_tablica[10] = { 0 }; //deklaracja tablicy
+	int* wsk; // deklaracja wskaznika typu int
+	wsk = jakas_tablica; // wsk wskazuje 1?szy element
+	for (int i = 0; i < 10; i++) {
+		wsk[i] = 9;
+		cout << wsk[i] << endl;
+		wsk++;
+	}
 }
 void swapg() {
 	int m;
