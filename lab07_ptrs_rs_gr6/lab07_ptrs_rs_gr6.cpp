@@ -22,8 +22,7 @@ int main() {
 		cout << "Indeks: " << i << "Adres: " << p << " Wartoœæ: " << *p << endl;
 		p++;
 		}*/
-
-
+	/*Zadanie 2.3
 	int a = 10;
 	int b = 20;
 	
@@ -40,8 +39,17 @@ int main() {
 	cout << "k = " << k << endl;
 	cout << "l = " << l << endl;
 	cout << "Po zamianie: " << endl;
-	swapg();
+	swapg();*/
 	
+	// Zad 1.
+	int a;
+	int* ptr;
+	ptr = &a;
+	cout << "Podaj liczbe calkowita: ";
+	cin >> *ptr;
+	a = *ptr;
+	cout << "Wartosc zmiennej: " << a << endl;
+
 
 }
 void swapg() {
