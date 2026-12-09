@@ -1,6 +1,22 @@
 #include <iostream>;
+using namespace std;
 
 
 int main() {
-	// próba
+	
+	//Zadanie2.1
+	const int size = 3;
+	int tab[size] = { 0, 1, 2 };
+
+	/*for (int i = 0; i < size; i++) {
+		cout << "Nr indeksu: " << i << "\tWartosc: " << tab[i] << endl;
+	}*/
+
+	int* ptr[size];
+	for (int i = 0; i < size; i++) {
+		ptr[i] = &tab[i];
+		cout << "Indeks: " << i << "Wartoœæ: " << *ptr[i] << endl;
+	}
+
+
 }
